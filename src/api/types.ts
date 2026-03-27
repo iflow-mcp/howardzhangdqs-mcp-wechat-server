@@ -91,6 +91,7 @@ export interface WeixinMessage {
   message_state?: number;
   item_list?: MessageItem[];
   context_token?: string;
+  ref_msg?: RefMessage;
 }
 
 export interface GetUpdatesResp {
